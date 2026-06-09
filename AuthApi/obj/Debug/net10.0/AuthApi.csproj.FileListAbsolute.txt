@@ -158,3 +158,4 @@ C:\Users\rabee\Desktop\Everyday\AuthFullStackApp\AuthApi\bin\Debug\net10.0\runti
 C:\Users\rabee\Desktop\Everyday\AuthFullStackApp\AuthApi\bin\Debug\net10.0\runtimes\win-arm64\native\e_sqlite3.dll
 C:\Users\rabee\Desktop\Everyday\AuthFullStackApp\AuthApi\bin\Debug\net10.0\runtimes\win-x64\native\e_sqlite3.dll
 C:\Users\rabee\Desktop\Everyday\AuthFullStackApp\AuthApi\bin\Debug\net10.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\rabee\Desktop\Everyday\AuthFullStackApp\AuthApi\obj\Debug\net10.0\AuthApi.sourcelink.json
